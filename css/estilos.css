@@ -1,0 +1,209 @@
+#title {
+	margin-top: 30px;
+	font-family: Merriweather;
+	font-weights: 700;
+}
+
+#subtitle {
+	margin-top: -16px;
+	font-family: Bricolage Grotesque;
+	font-weight: 200;
+}
+
+#navbarNav {
+	margin-top: 10px;
+	font-family: Bricolage Grotesque;
+	color: white;
+	font-weight: 400;
+	background-color: #FCD9E9;
+}
+
+#navbarNav a:hover{
+	color: #d62d72;
+}
+
+
+.Titulos {
+	margin-top: 10px;
+	font-family: Merriweather;
+	font-weight: 900;
+	text-align: center;
+	color: white;
+}
+
+.Textos {
+	margin-top: 20px;
+	font-family: Bricolage Grotesque;
+	font-weight : 200;
+	text-align: justify;
+	color: white;
+}
+
+
+#vector {
+	margin-top: 30px;
+	max-width: 400px;
+	height: auto;
+}
+
+#ilustracion {
+	margin-top: 30px;
+	max-width: 300px;
+	height: auto;
+	border-radius: 15px;
+}
+
+#invitacion {
+	font-family: Bricolage Grotesque;
+	font-weight: 500;
+	text-align: center;
+	color: white;
+}
+
+#invitacion a{
+	color:white;
+}
+
+.plus a{
+	color: black !important;
+}
+
+
+.am {
+	margin-top: 25px;
+	background-color: #eb5b90;
+	padding: 10px;
+	border-radius: 15px;
+}
+
+.footer-container{
+	text-align: center;
+	font-family: Bricolage Grotesque;
+	font-weight: 300;
+	margin-top: 30px;
+}
+
+#banner {
+	max-width: 420px;
+	height: auto;
+	text-align: center;
+}
+
+.titulo {
+	margin-top: 20px;
+	font-family: Merriweather;
+	font-weight: 500px;
+	color: #eb5b90;
+	text-align: center;
+}
+
+.bannerfinal {
+	max-width: 500px;
+	height: auto;
+	margin-top: 10px;
+}
+
+.correo {
+	margin-top: -15px;
+}
+
+.subtitulo {
+	font-family: Bricolage Grotesque;
+	font-weight: 400;
+	text-align: center;
+	margin-top: -15px;
+}
+
+.subtitulo2 {
+	font-family: Bricolage Grotesque;
+	font-weight: 400;
+	text-align: center;
+	margin-top: 20px;
+}
+
+#carousel1 {
+	margin-top: 30px;
+}
+
+
+#Poste {
+	margin-top: 30px;
+	max-width: 500px;
+	height: auto;
+	border-radius: 15px;
+}
+
+#carousel2 {
+	margin-top: 20px;
+}
+
+.mecanismos {
+	margin-top: 30px;
+	max-width: 500px;
+	height: auto;
+	border-radius: 15px;	
+	margin-left: 20px ;
+}
+
+.mecanismos1 {
+	margin-top: 30px;
+	max-width: 500px;
+	height: auto;
+	border-radius: 15px;	
+	margin-left: 23px;
+}
+
+.SU {
+	margin-top: 30px;
+	max-width: 500px;
+	height: auto;
+	text-align: center;
+}
+
+.Ilust {
+	margin-top: 30px;
+	max-width: 500px;
+	height: auto;
+	border-radius: 15px;
+}
+
+#carousel3 {
+	width: 600px;
+	max-width: 800px;
+	margin: 0 auto;
+	margin-top: 30px;
+}
+
+#carousel4 {
+	width: 600px;
+	max-width: 500px;
+	margin: 0 auto;
+	margin-top: 30px;
+}
+
+#carousel5 {
+	width: 800px;
+	max-width: 500px;
+	margin: 0 auto;
+	margin-top: 30px;
+}
+
+#carousel6 {
+	width: 800px;
+	max-width: 800px;
+	margin: 0 auto;
+	margin-top: 30px;
+}
+
+#carousel7 {
+	width: 800px;
+	max-width: 800px;
+	margin: 0 auto;
+	margin-top: 30px;
+}
+
+#showreel {
+	margin-top: 30px;
+	max-width: 500px;
+	height: auto;
+}
